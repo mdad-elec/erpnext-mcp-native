@@ -1,5 +1,7 @@
 # erpnext-mcp-native
 
+[![mdad-elec/erpnext-mcp-native MCP server](https://glama.ai/mcp/servers/mdad-elec/erpnext-mcp-native/badges/score.svg)](https://glama.ai/mcp/servers/mdad-elec/erpnext-mcp-native)
+
 An **in-process MCP server for ERPNext** — install it as a Frappe app and Claude,
 ChatGPT, and n8n get 16 read-only ERP tools over JSON-RPC, authenticated by OAuth 2.0
 or a simple API key. No separate process, no REST proxying: tools run inside your
